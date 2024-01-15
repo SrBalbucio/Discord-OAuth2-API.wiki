@@ -2,19 +2,20 @@
 
 ### Maven
 ```
-	<repositories>
-		<repository>
-		    <id>jitpack.io</id>
-		    <url>https://jitpack.io</url>
-		</repository>
-	</repositories>
+<repositories>
+<repository>
+  <id>hyperpowered-maven-releases</id>
+  <name>HyperPowered Maven Repository</name>
+  <url>https://maven.hyperpowered.net/releases</url>
+</repository>
+</repositories>
 ```
 ```
-	<dependency>
-	    <groupId>com.github.SrBalbucio</groupId>
-	    <artifactId>discord-oauth2-api</artifactId>
-	    <version>v1.0.4</version>
-	</dependency>
+<dependency>
+  <groupId>balbucio.discordoauth</groupId>
+  <artifactId>discord-oauth2-api</artifactId>
+  <version>1.0.6</version>
+</dependency>
 ```
 
 ### Gradle
@@ -22,12 +23,15 @@
 	allprojects {
 		repositories {
 			...
-			maven { url 'https://jitpack.io' }
+maven {
+    name "hyperpoweredMaven"
+    url "https://maven.hyperpowered.net/<repository>"
+}
 		}
 	}
 ```
 ```
-	dependencies {
-	        implementation 'com.github.SrBalbucio:discord-oauth2-api:v1.0.4'
-	}
+dependencies {
+implementation "balbucio.discordoauth:discord-oauth2-api:1.0.6"
+}
 ```
