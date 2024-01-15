@@ -25,7 +25,7 @@
 			...
 maven {
     name "hyperpoweredMaven"
-    url "https://maven.hyperpowered.net/<repository>"
+    url "https://maven.hyperpowered.net/releases"
 }
 		}
 	}
